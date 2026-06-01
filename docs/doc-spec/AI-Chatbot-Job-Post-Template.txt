@@ -1,0 +1,67 @@
+CHATBOT & CONVERSATIONAL AI
+AI Chatbot cho shop mỹ phẩm
+AI-Generated Draft  •  ID: SUG-938679
+📋 GENERAL INFO
+Business Domain
+E-commerce / Retail
+Category
+Chatbot & Conversational AI
+Experience Level
+Intermediate
+Budget
+Fixed Price: 500 - 800 USD
+Timeline
+14 days
+Skills Required
+AI Chatbot  •  NLP  •  Node.js / Python  •  OpenAI API  •  RAG  •  React / Next.js  •  Multilingual NLP
+📝 JOB DESCRIPTION
+Phát triển chatbot AI đa ngôn ngữ (Tiếng Việt và Tiếng Anh) cho shop mỹ phẩm, hỗ trợ tư vấn sản phẩm và giải đáp thắc mắc.
+🎯 EXPECTED OUTCOME
+Tăng trải nghiệm khách hàng, tư vấn sản phẩm 24/7 và hỗ trợ FAQ.
+🗓️ MILESTONES
+1. Khảo sát & làm rõ yêu cầu
+Payment: 20%
+  •  
+2 days
+Làm rõ yêu cầu, dữ liệu, phạm vi MVP.
+✓ Acceptance Criteria: 
+Tài liệu đặc tả yêu cầu chi tiết (SRS) và luồng hội thoại được khách hàng ký duyệt.
+2. Phát triển MVP Chatbot
+Payment: 40%
+  •  
+8 days
+Xây chatbot MVP trả lời FAQ và tư vấn cơ bản.
+✓ Acceptance Criteria: 
+Chatbot MVP có thể truy cập qua URL demo, xử lý thành công ít nhất 80% câu hỏi FAQ và tư vấn sản phẩm cơ bản theo kịch bản test đã thống nhất.
+3. Kiểm thử & tối ưu
+Payment: 30%
+  •  
+3 days
+Kiểm tra hiệu năng chatbot, chỉnh sửa hội thoại sai lệch.
+✓ Acceptance Criteria: 
+Chatbot chạy ổn định trên môi trường staging, đạt tỷ lệ phản hồi chính xác > 85% trên bộ dữ liệu kiểm thử.
+4. Bàn giao & hướng dẫn
+Payment: 10%
+  •  
+1 day
+Bàn giao mã nguồn và tài liệu hướng dẫn vận hành.
+✓ Acceptance Criteria: 
+Mã nguồn đầy đủ, tài liệu kỹ thuật (deployment, API, cấu hình) và hướng dẫn vận hành được bàn giao.
+❓ CLARIFICATION QUESTIONS & ANSWERS
+Q1: 
+Shop có website hoặc nền tảng hiện tại chưa?
+A: 
+No answer provided.
+Q2: 
+Chatbot cần hỗ trợ những ngôn ngữ nào?
+A: 
+No answer provided.
+Q3: 
+Có cần tích hợp CRM hoặc công cụ khác không?
+A: 
+No answer provided.
+⚠️ RISKS & RECOMMENDATIONS
+⚠ 
+Budget phù hợp cho MVP, hạn chế thêm tính năng mở rộng.
+⚠ 
+Thời gian có thể thay đổi nếu scope phát sinh.

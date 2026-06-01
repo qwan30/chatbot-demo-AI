@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #6B54FB;
+  --color-brand-secondary: #A67DE5;
+  --color-brand-cta: #02AD54;
+  --color-brand-bg-app: #F6F7FA;
+  --color-brand-bg-sidebar: #F6F7FA;
+  --color-brand-bg-chat: #FFFFFF;
+  --color-brand-bg-card: #FFFFFF;
+  --color-brand-border: #E4E7EC;
+  --color-brand-text-primary: #0F172A;
+  --color-brand-text-muted: #475569;
+  --color-brand-text-light: #94A3B8;
+  --color-brand-success-bg: #DCFCE7;
+  --color-brand-success-text: #02AD54;
+  --color-brand-warning-text: #FEB923;
+  --color-brand-warning-bg: #FFF8E6;
+  --color-brand-accent-purple: #736CF4;
+  
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Custom Scrollbar Styles for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E2E8F0;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #CBD5E1;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-brand-bg-app);
+  color: var(--color-brand-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+/* Custom anims or utilities */
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}

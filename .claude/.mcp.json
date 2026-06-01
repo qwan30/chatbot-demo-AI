@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "figma-mcp-go": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@vkhanhqui/figma-mcp-go"
+      ],
+      "env": {
+        "FIGMA_API_KEY": "figd_BhrJ7CLxeN2MOSRRLy9DS_Yr7BjeA_sTe0cXsCmO"
+      }
+    }
+  }
+}
