@@ -9,3 +9,13 @@ dist/
 
 # Downloaded Harness CLI binary for installed project instances.
 scripts/bin/harness-cli
+
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment variables (contains sensitive API keys)
+.env
+.env.local
+.env.*.local
+
